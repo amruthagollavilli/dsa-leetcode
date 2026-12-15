@@ -1,15 +1,15 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-       int sum = 0;
-       int max = nums[0];
-       for(int num:nums){
-         sum += num;
-         if(sum > max){
+     int max = nums[0];
+     int sum = 0;
+       for(int num :nums){
+        sum += num;
+        if(sum > max){
             max = sum;
-         }
-         if(sum < 0){
-           sum = 0;
-         }
+        }
+        if(sum < 0){
+            sum =0;
+        }
        }
        return max;
     }
